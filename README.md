@@ -1,5 +1,3 @@
-# Vipin Gautam
-
 <h1 align="center">Vipin Gautam</h1>
 <h3 align="center">Doctoral Researcher | Computer Vision & Deep Learning</h3>
 
