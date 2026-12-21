@@ -8,7 +8,7 @@
 - 🧠 My recent focus includes **prototype-guided learning, modality alignment, and feature refinement techniques**
 
 - ⚙️ I also work with **high-performance training pipelines, distributed systems, and GPU optimization**
-- 
+  
 - 💬 Ask me about **Deep Learning, Computer Vision, model design, training dynamics, and video understanding systems**
 
 - 📫 How to reach me **vipin24231104@iitgoa.ac.in**
